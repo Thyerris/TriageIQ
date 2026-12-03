@@ -1,0 +1,19 @@
+spring:
+  security:
+    user:
+      name: admin
+      password: admin
+  datasource:
+    url: jdbc:postgresql://localhost:5432/triageiq
+    username: triageiq
+    password: triageiq
+  jpa:
+    hibernate:
+      ddl-auto: validate
+    open-in-view: false
+
+logging:
+  level:
+    org:
+      springframework:
+        security: DEBUG
